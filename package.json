@@ -1,0 +1,22 @@
+{
+  "name": "comercializadoratechnova_node",
+  "version": "1.0.0",
+  "description": "proyectofinalIntroduccionALosSistemasDeComputo",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "proyecto",
+    "comercializadora"
+  ],
+  "author": "Kenny Terraza",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "mssql": "^12.5.4",
+    "mysql2": "^3.22.3"
+  },
+  "type": "module"
+}
